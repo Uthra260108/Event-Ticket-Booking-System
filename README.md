@@ -15,8 +15,6 @@ A console-based **Event Ticket Booking System** developed using **C++**.
   
 - Generate ticket IDs
 
-
-  
 - Supports Concert, Sports, and Theater events
 
 ## 🛠️ Concepts Used
